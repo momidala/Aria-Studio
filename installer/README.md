@@ -14,7 +14,7 @@ that cannot be built from WSL. Your remaining steps are enumerated in order belo
 | `staging/therd-package.exe` | **BUILT** | PE32+, MinGW cross-compile; no extra DLLs |
 | `dist/gravityar-0.1.0.vsix` | **BUILT** | Phase 27 + 27.5 APIs; shared/ included; 604 KB |
 | `dist/gravityar-blender-1.0.0.zip` | **BUILT** | Blender 4.2+ Extension format; all Phase 26.8 occlusion changes |
-| `dist/hello-park.therd` | **BUILT** | Packaged by Linux therd-package; script compiled to bytecode; 1219 bytes |
+| `dist/hello-park.therd` | **BUILT** | Packaged by Linux therd-package; script compiled to bytecode; 1247 bytes |
 | `worlds/hello-park/` | **SOURCE** | World source (manifest + .grav) for reference / re-packaging |
 | `therd-setup.iss` | **WRITTEN** | Inno Setup 6 script; ready to compile after step 4 below |
 
@@ -190,7 +190,7 @@ Aria-Studio/installer/
 ├── dist/
 │   ├── gravityar-0.1.0.vsix      ← VSCode extension (READY, Phase 27+27.5)
 │   ├── gravityar-blender-1.0.0.zip ← Blender 4.2+ Extension (READY)
-│   └── hello-park.therd          ← Sample world, script compiled (READY, 1219 bytes)
+│   └── hello-park.therd          ← Sample world, script compiled (READY, 1247 bytes)
 ├── worlds/
 │   └── hello-park/               ← World source
 │       ├── manifest.json
