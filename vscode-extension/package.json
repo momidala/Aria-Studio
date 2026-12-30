@@ -86,7 +86,7 @@
     "test": "npm run compile:shared && tsc -p server/tsconfig.test.json && node --test server/out/test/detector.test.js server/out/test/ariaApi.test.js"
   },
   "devDependencies": {
-    "@types/vscode": "^1.74.0",
+    "@types/vscode": "^1.150.0",
     "@types/node": "^18.0.0",
     "typescript": "^5.0.0"
   },
