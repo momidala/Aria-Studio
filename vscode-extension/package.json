@@ -93,6 +93,6 @@
   "dependencies": {
     "vscode-languageclient": "^9.0.0",
     "vscode-languageserver": "^9.0.0",
-    "vscode-languageserver-textdocument": "^1.0.0"
+    "vscode-languageserver-textdocument": "^1.0.16"
   }
 }
